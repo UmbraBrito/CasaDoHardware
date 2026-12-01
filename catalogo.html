@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" type="image/png" href="img/identidade/favicon.png" />
+        <title>Produtos | Casa do Hardware</title>
+    </head>
+    <body>
+        <!-- Faixa e menu da loja -->
+        <div id="bannerTopo"></div>
+        <div id="cabecalho"></div>
+        <div class="limite" id="catalogoProdutos">
+            <p class="aviso" id="aviso"></p>
+            <p class="trilha">
+                <a href="index.html">Início</a>
+                / Tecnologia
+            </p>
+            <div class="banner">
+                <img class="banner-desktop" src="img/banners/catalogo.png" alt="Peças, computadores e periféricos" />
+                <img
+                    class="banner-celular"
+                    src="img/banners/catalogo-celular.png"
+                    alt="Peças, computadores e periféricos"
+                />
+            </div>
+            <h1 class="catalogo-titulo">Produtos de tecnologia</h1>
+            <!-- Categorias na lateral e produtos ao lado -->
+            <div class="catalogo-layout">
+                <div>
+                    <div class="categorias-lateral">
+                        <h2>Categorias</h2>
+                        <p><a href="#placas-video">Placas de vídeo</a></p>
+                        <p><a href="#processadores">Processadores</a></p>
+                        <p><a href="#placas-mae">Placas-mãe</a></p>
+                        <p><a href="#memoria">Memória RAM</a></p>
+                        <p><a href="#ssd">SSD</a></p>
+                        <p><a href="#fontes">Fontes</a></p>
+                        <p><a href="#coolers">Coolers</a></p>
+                        <p><a href="#kits">Kits</a></p>
+                        <p><a href="#hd">HD</a></p>
+                        <p><a href="#monitores">Monitores</a></p>
+                        <p><a href="#notebooks">Notebooks</a></p>
+                        <p><a href="#teclados">Teclados</a></p>
+                        <p><a href="#mouses">Mouses</a></p>
+                        <p><a href="#headsets">Headsets</a></p>
+                        <p><a href="#cadeiras-gamer">Cadeiras gamer</a></p>
+                    </div>
+                    <div class="banner banner-lateral">
+                        <img
+                            src="img/banners/lateral-catalogo.png"
+                            alt="Notebook Lenovo IdeaPad Slim 3, Ryzen 5 e SSD de 512 GB por R$ 4.703,04 no Pix"
+                        />
+                    </div>
+                </div>
+                <!-- As grades recebem os produtos pelo JavaScript -->
+                <div>
+                    <section class="catalogo-secao" id="placas-video">
+                        <h2>Placas de vídeo</h2>
+                        <div class="grade" id="gradePlacasVideo"></div>
+                    </section>
+                    <section class="catalogo-secao" id="processadores">
+                        <h2>Processadores</h2>
+                        <div class="grade" id="gradeProcessadores"></div>
+                    </section>
+                    <section class="catalogo-secao" id="placas-mae">
+                        <h2>Placas-mãe</h2>
+                        <div class="grade" id="gradePlacasMae"></div>
+                    </section>
+                    <section class="catalogo-secao" id="memoria">
+                        <h2>Memória RAM</h2>
+                        <div class="grade" id="gradeMemoria"></div>
+                    </section>
+                    <section class="catalogo-secao" id="ssd">
+                        <h2>SSD</h2>
+                        <div class="grade" id="gradeSsd"></div>
+                    </section>
+                    <section class="catalogo-secao" id="fontes">
+                        <h2>Fontes</h2>
+                        <div class="grade" id="gradeFontes"></div>
+                    </section>
+                    <section class="catalogo-secao" id="coolers">
+                        <h2>Coolers</h2>
+                        <div class="grade" id="gradeCoolers"></div>
+                    </section>
+                    <section class="catalogo-secao" id="kits">
+                        <h2>Kits de hardware</h2>
+                        <div class="grade" id="gradeKits"></div>
+                    </section>
+                    <section class="catalogo-secao" id="hd">
+                        <h2>Discos rígidos (HD)</h2>
+                        <div class="grade" id="gradeHd"></div>
+                    </section>
+                    <section class="catalogo-secao" id="monitores">
+                        <h2>Monitores</h2>
+                        <div class="grade" id="gradeMonitores"></div>
+                    </section>
+                    <section class="catalogo-secao" id="notebooks">
+                        <h2>Notebooks</h2>
+                        <div class="grade" id="gradeNotebooks"></div>
+                    </section>
+                    <section class="catalogo-secao" id="teclados">
+                        <h2>Teclados</h2>
+                        <div class="grade" id="gradeTeclados"></div>
+                    </section>
+                    <section class="catalogo-secao" id="mouses">
+                        <h2>Mouses</h2>
+                        <div class="grade" id="gradeMouses"></div>
+                    </section>
+                    <section class="catalogo-secao" id="headsets">
+                        <h2>Headsets</h2>
+                        <div class="grade" id="gradeHeadsets"></div>
+                    </section>
+                    <section class="catalogo-secao" id="cadeiras-gamer">
+                        <h2>Cadeiras gamer</h2>
+                        <div class="grade" id="gradeCadeiras"></div>
+                    </section>
+                </div>
+            </div>
+        </div>
+        <div id="rodape"></div>
+        <script src="js/produtos.js"></script>
+        <script src="js/site.js"></script>
+    </body>
+</html>

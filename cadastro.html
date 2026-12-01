@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" type="image/png" href="img/identidade/favicon.png" />
+        <title>Cadastro | Casa do Hardware</title>
+    </head>
+    <body>
+        <!-- Faixa e menu da loja -->
+        <div id="bannerTopo"></div>
+        <div id="cabecalho"></div>
+        <div id="conteudo" class="limite">
+            <div class="trilha">
+                <a href="index.html">Início</a>
+                / Cadastro
+            </div>
+            <h1 class="pagina-titulo">Cadastro</h1>
+            <p class="texto-pagina">Preencha os dados para fazer seu cadastro.</p>
+            <p class="aviso" id="aviso"></p>
+            <!-- Campos do cadastro -->
+            <form class="formulario">
+                <label>Nome</label>
+                <input id="nome" type="text" />
+                <label>E-mail</label>
+                <input id="email" type="email" />
+                <label>Cidade</label>
+                <input id="cidade" type="text" />
+                <button type="button" onclick="salvarCadastro()">Salvar cadastro</button>
+            </form>
+        </div>
+        <div id="rodape"></div>
+        <script src="js/produtos.js"></script>
+        <script src="js/site.js"></script>
+    </body>
+</html>
